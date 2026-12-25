@@ -58,7 +58,7 @@ inside an `ubuntu:26.04` container and does not install anything on the host.
 ```bash
 git clone <this-repository-url>
 cd ubuntu-2604-mutter-touch-fix
-./build.sh
+bash build.sh
 ```
 
 `build.sh`:
